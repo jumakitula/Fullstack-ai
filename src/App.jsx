@@ -11,7 +11,7 @@ export default function App() {
     <>
       <Navbar />
       {isDemo && (
-        <p className="demo-banner">Demo mode: the API runs in your browser and saves history on this device only.</p>
+        <p className="demo-banner"></p>
       )}
       <main className="page">
         <Routes>
