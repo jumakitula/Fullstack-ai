@@ -11,7 +11,7 @@ export default function App() {
     <>
       <Navbar />
       {isDemo && (
-        <p className="demo-banner"></p>
+        <p className="demo-banner">Running in browser demo mode (set VITE_API_URL to connect Flask backend).</p>
       )}
       <main className="page">
         <Routes>
